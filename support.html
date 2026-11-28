@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Center - Survey King</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  color: #333;
+}
+header {
+  background: #1769e0;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 15px;
+}
+.card {
+  background: white;
+  padding: 22px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px #ddd;
+}
+h2 {
+  color: #1769e0;
+}
+p {
+  line-height: 1.7;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+}
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 18px;
+  background: #1769e0;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.notice {
+  font-size: 13px;
+  color: #777;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Survey King Support</h1>
+<p>How can we help you?</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Welcome to Support</h2>
+<p>
+Welcome to the Survey King Support Center.
+Here you can find help with your account,
+surveys and general questions.
+</p>
+</div>
+
+<div class="card">
+<h2>Account Help</h2>
+<p>
+If you have trouble accessing your account,
+check your login details and account information.
+</p>
+</div>
+
+<div class="card">
+<h2>Survey Help</h2>
+<p>
+Survey availability depends on eligibility
+and current platform opportunities.
+</p>
+</div>
+
+<div class="card">
+<h2>Payment Questions</h2>
+<p>
+Check the official reward and payment rules
+before requesting any withdrawal.
+</p>
+</div>
+
+<div class="card">
+<h2>Send a Support Request</h2>
+
+<form id="supportForm">
+
+<label>Your Name</label>
+<input type="text" id="name" required>
+
+<label>Email Address</label>
+<input type="email" id="email" required>
+
+<label>Subject</label>
+<input type="text" id="subject" required>
+
+<label>Describe Your Problem</label>
+<textarea id="message" rows="5" required></textarea>
+
+<button type="submit">Submit Request</button>
+
+<p class="notice">
+Demo form only. A backend service is required
+to deliver support requests.
+</p>
+
+</form>
+</div>
+
+</div>
+
+<footer>
+&copy; 2026 Survey King. All Rights Reserved.
+</footer>
+
+<script>
+document.getElementById("supportForm")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  alert("Your form is ready, but support message delivery has not been connected yet.");
+
+  this.reset();
+});
+</script>
+
+</body>
+</html>
