@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Survey - Survey King</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #1e293b;
+    }
+    header {
+      background: #172554;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    main {
+      max-width: 650px;
+      margin: 30px auto;
+      padding: 16px;
+    }
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0,0,0,.06);
+    }
+    label {
+      display: block;
+      margin: 18px 0 7px;
+      font-weight: bold;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+    textarea { min-height: 130px; resize: vertical; }
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 14px;
+      border: 0;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .notice {
+      background: #eff6ff;
+      padding: 12px;
+      border-radius: 8px;
+      color: #1e40af;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    a { color: #2563eb; }
+    #message { margin-top: 15px; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Survey King</h1>
+  <p>Survey Submission</p>
+</header>
+
+<main>
+  <div class="card">
+    <h2>Submit Your Survey</h2>
+
+    <p class="notice">
+      This is a demonstration form. Your response will not be
+      saved or sent to a server until a secure backend is connected.
+      Do not enter private or sensitive information.
+    </p>
+
+    <form id="surveyForm">
+      <label for="surveyId">Survey ID</label>
+      <input id="surveyId" name="surveyId"
+             placeholder="Enter survey ID" required>
+
+      <label for="answer">Your Answer</label>
+      <textarea id="answer" name="answer"
+                placeholder="Write your answer here..."
+                required></textarea>
+
+      <button type="submit">Submit Response</button>
+    </form>
+
+    <p id="message" role="status"></p>
+    <p><a href="survey.html">← Back to Surveys</a></p>
+  </div>
+</main>
+
+<script>
+  document.getElementById("surveyForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("message").textContent =
+      "Demo only: your response has not been saved. Backend connection is required.";
+
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
