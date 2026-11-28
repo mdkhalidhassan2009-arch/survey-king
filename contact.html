@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Survey King</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      color: #222;
+    }
+    header {
+      background: #172554;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+    main {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      margin-top: 7px;
+      border: 1px solid #ccc;
+      border-radius: 7px;
+    }
+    button {
+      margin-top: 18px;
+      padding: 12px 22px;
+      background: #2563eb;
+      color: white;
+      border: 0;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    a {
+      color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Contact Survey King</h1>
+    <p>We would like to hear from you</p>
+  </header>
+
+  <main>
+    <h2>Send Us a Message</h2>
+
+    <form onsubmit="event.preventDefault(); alert('This is a demo form. Message was not sent.');">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p><a href="index.html">Back to Home</a></p>
+    <p><small>Demo version: messages are not actually sent or stored.</small></p>
+  </main>
+
+</body>
+</html>
