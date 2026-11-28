@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Survey King Profile</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f1f5f9;
+color:#172554;
+}
+header{
+background:#172554;
+color:white;
+padding:22px;
+font-size:24px;
+font-weight:bold;
+}
+main{
+max-width:500px;
+margin:25px auto;
+padding:20px;
+}
+.card{
+background:white;
+padding:25px;
+border-radius:14px;
+box-shadow:0 3px 12px #ddd;
+}
+h2{text-align:center}
+.avatar{
+width:85px;
+height:85px;
+border-radius:50%;
+background:#dbeafe;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:40px;
+margin:auto;
+}
+input{
+width:100%;
+padding:13px;
+margin:9px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+button{
+width:100%;
+padding:13px;
+background:#2563eb;
+color:white;
+border:0;
+border-radius:8px;
+font-size:16px;
+}
+.note{text-align:center;color:#64748b}
+</style>
+</head>
+<body>
+<header>👑 Survey King</header>
+<main>
+<div class="card">
+<div class="avatar">👤</div>
+<h2>User Profile</h2>
+<p>Full Name</p>
+<input type="text" placeholder="Enter your name">
+<p>Email Address</p>
+<input type="email" placeholder="Enter your email">
+<p>Account Status</p>
+<input type="text" value="Demo Account" readonly>
+<button onclick="alert('Demo profile only. Data is not saved.')">
+Update Profile
+</button>
+<p class="note">Survey King - Demo Mode</p>
+</div>
+</main>
+</body>
+</html>
