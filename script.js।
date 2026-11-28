@@ -1,0 +1,74 @@
+
+"use strict";
+
+// Survey King - Demo JavaScript
+
+const SurveyKing = {
+  appName: "Survey King",
+  mode: "DEMO",
+
+  surveys: [
+    {
+      id: 1,
+      title: "General Survey",
+      questions: 5,
+      points: 10
+    },
+    {
+      id: 2,
+      title: "Technology Survey",
+      questions: 5,
+      points: 15
+    },
+    {
+      id: 3,
+      title: "Education Survey",
+      questions: 5,
+      points: 20
+    }
+  ],
+
+  getSurveys() {
+    return this.surveys;
+  },
+
+  startSurvey(id) {
+    const survey = this.surveys.find(item => item.id === id);
+
+    if (!survey) {
+      alert("Survey not found!");
+      return;
+    }
+
+    alert(
+      survey.title +
+      "\nQuestions: " + survey.questions +
+      "\nDemo Points: " + survey.points +
+      "\n\nDemo survey only. No real rewards."
+    );
+  },
+
+  showWelcome() {
+    console.log("Welcome to Survey King!");
+    console.log("Demo Mode Active");
+  }
+};
+
+// Start application
+SurveyKing.showWelcome();
+
+// Global function for survey buttons
+function startSurvey(id) {
+  SurveyKing.startSurvey(id);
+}
+
+// Demo password validation
+function validatePassword(password) {
+  return typeof password === "string" &&
+         password.length >= 12;
+}
+
+// Demo email validation
+function validateEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
