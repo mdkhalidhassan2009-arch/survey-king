@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Survey King Registration</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#eef2ff;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+.container{
+background:white;
+padding:28px;
+border-radius:15px;
+width:100%;
+max-width:400px;
+box-shadow:0 5px 20px #ccd;
+}
+h1{text-align:center;color:#172554}
+p{text-align:center;color:#64748b}
+input{
+width:100%;
+padding:14px;
+margin:9px 0;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:15px;
+}
+button{
+width:100%;
+padding:14px;
+background:#2563eb;
+color:white;
+border:0;
+border-radius:8px;
+font-size:17px;
+font-weight:bold;
+}
+.note{font-size:12px;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>👑 Survey King</h1>
+<p>Create Your Account</p>
+
+<form onsubmit="event.preventDefault();alert('Demo only: Registration system is not connected yet.');">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="password" placeholder="Create Password (12+ characters)" minlength="12" required>
+<input type="password" placeholder="Confirm Password" minlength="12" required>
+<button type="submit">Register</button>
+</form>
+
+<p class="note">Demo Registration Page</p>
+</div>
+</body>
+</html>
